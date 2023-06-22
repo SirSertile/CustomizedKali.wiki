@@ -2,4 +2,7 @@
 * Create and document a guide to install and customize Kali Linux for penetration testing
 * Make Kali Linux pretty
 * Test out tiling window managers
+# Tiling Window Manager research 
+* [[i3]] 
+* [[awesomeWM]]
 
