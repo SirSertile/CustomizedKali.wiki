@@ -10,7 +10,7 @@
 * flameshot (customized colors) 
 * neofetch 
 * [lemonbar](https://github.com/LemonBoy/bar)
-  * Bar and stuff
+  * Status bar and stuff
 * [siji](https://github.com/stark/siji) 
   * Glyphs and stuff
 * [bitmap-fonts](https://github.com/Tecate/bitmap-fonts)
