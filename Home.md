@@ -4,5 +4,7 @@
 * Test out tiling window managers
 # Tiling Window Manager research 
 * [[i3]] 
+  * [i3 homepage](https://i3wm.org/)
 * [[awesomeWM]]
+  * [awesomeWM homepage](https://awesomewm.org/)
 
