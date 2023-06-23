@@ -15,3 +15,7 @@
 * Something with keybinds for rapid launch of commonly used programs
 # Status
 * [BPYtop](https://github.com/aristocratos/bpytop)
+# Network Connectivity
+* [wicd-curses](https://linux.die.net/man/8/wicd-curses)
+  * Previously used wicd-curses 
+  * 
