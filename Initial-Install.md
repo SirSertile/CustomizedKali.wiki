@@ -8,7 +8,7 @@ Select boot from USB.
 # First steps on the command line
 Log in 
 Connect computer to Ethernet 
-Run ~~sudo dhclient~~ to start the DHCP connection process
-Hit a classic ~~sudo apt update~~ and ~~sudo apt upgrade~~
+Run ``sudo dhclient`` to start the DHCP connection process
+Hit a classic ``sudo apt update`` and ``sudo apt upgrade``
 Install Kali Linux without the desktop environment. We will install this manually later. 
 # Installing X11
