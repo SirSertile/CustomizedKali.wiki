@@ -15,9 +15,8 @@
   * Glyphs and stuff
 * [bitmap-fonts](https://github.com/Tecate/bitmap-fonts)
   * Bitmap fonts from Tecate
-# Programs I have to research 
-* Vim-like commands in browser 
-  * I have previously used qutebrowser. It had issues with google authentication, so I'll need to check this
+# Research 
+* [[Researching programs]]
 # Execution
 * [[Initial Install]]
 # Tiling Window Manager research 
