@@ -1,7 +1,8 @@
 # Creating a bootable drive
-* Download the latest Kali Linux Netinstaller
+* Download the latest Kali Linux installer
+  * You can use the minimal or full installer - up to you
 * Flash it to an appropriately sized USB drive with Rufus
-# Installation
+# Installation of base Kali without a desktop environment 
 * Power on the laptop and interrupt the startup. 
 * Select boot from USB and set the boot device to your bootable USB.
 * Install Kali Linux with your preferred settings until you reach the Software Selection page.
@@ -9,6 +10,6 @@
 * Select the Large collection of tools.
 # First steps on the command line
 * Log in 
-* Connect computer to Ethernet 
+* Connect your computer to Ethernet 
 * Run ``sudo dhclient`` to start the DHCP connection process
-* Hit a classic ``sudo apt update`` and ``sudo apt upgrade``
+* Run ``sudo apt update`` and ``sudo apt upgrade`` to update repositories and upgrade the installed packages
