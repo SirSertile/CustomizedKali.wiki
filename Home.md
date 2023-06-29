@@ -19,6 +19,7 @@
 * [[Researching programs]]
 # Execution
 * [[Initial Install]]
+* [[Installing AwesomeWM]]
 # Tiling Window Manager research 
 * [[i3]] 
   * [i3 homepage](https://i3wm.org/)
