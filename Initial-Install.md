@@ -17,3 +17,5 @@
 * [LY](https://github.com/fairyglade/ly) is a login manager, which allows you to select a window manager on boot.
 * Install dependencies to compile LY by running 
 * `sudo apt install build-essential libpam0g-dev libxcb-xkb-dev`
+* Follow the install instructions on the github for LY. 
+* Note: As you currently do not have Xserver installed, if you login with xinitrc instead of shell, it will look for the nonexistent X directory and encounter an error. Make sure to boot with shell.
