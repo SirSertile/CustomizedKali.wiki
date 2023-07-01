@@ -1,7 +1,9 @@
 # Project Goal
+#### This project assumes some familiarity with Linux through the command line. This should probably not be your first experience with Linux, but once you have the fundamentals from a terminal down, this should be fun and informative
 * Create and document a guide to install and customize Kali Linux for penetration testing
 * Make Kali Linux pretty
 * Test out tiling window managers
+* Add a list of repositories and resources that I use while penetration testing
 # Programs I want
 * ranger
 * feh
