@@ -6,7 +6,9 @@
 # Install sublime text to configure rc.lua
 * Download the 64 bit .deb file from [sublime text's site](https://www.sublimetext.com/download)
 * `sudo dpkg -i (.deb file)` 
-# Understanding your config file 
+# Understanding your config file
+## What is going on? 
+* Hit your modifier key + s to get a quick help dialog
 ## Mod key? 
 * Modifier key is set and is the key you press in combo with others to interact with the windows manager. 
 ## Can I use this without keybinds?
