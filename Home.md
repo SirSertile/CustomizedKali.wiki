@@ -19,6 +19,7 @@
   * Bitmap fonts from Tecate
 # Research 
 * [[Researching programs]]
+* [Awesome Rices Github](https://github.com/zemmsoares/awesome-rices)
 # Execution
 * [[Initial Install]]
 * [[Installing AwesomeWM]]
