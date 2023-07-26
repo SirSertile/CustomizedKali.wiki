@@ -3,6 +3,8 @@
 * The default config file is not in the user's directory, so we need to copy it 
 * Copy rc.lua to .config/awesome
   * `mkdir $HOME/.config/awesome && cp /etc/xdg/awesome/rc.lua $HOME/.config/awesome/rc.lua`
+* Copy theme.lua to .config/awesome
+  * `cp /etc/xdg/awesome/default/theme.lua $HOME/.config/awesome/mytheme.lua`
 # Install sublime text to configure rc.lua
 * Download the 64 bit .deb file from [sublime text's site](https://www.sublimetext.com/download)
 * `sudo dpkg -i (.deb file)` 
@@ -18,3 +20,6 @@
 ## My changes aren't showing up, even though I saved the rc.lua file?
 * If you've saved the rc.lua file and it's the one you have in the .config/awesome directory, make sure to restart awesome for changes to be reflected
   * Default keybind is Mod4 + Shift + R 
+# Point the rc.lua file to pull theming from mytheme.lua
+* By default, it should be on line 52. Change this to the following:
+  * `beautiful.init(gears.filesystem.get_configuration_dir().."mytheme.lua")`
