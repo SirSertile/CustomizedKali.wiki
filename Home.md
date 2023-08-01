@@ -20,9 +20,11 @@
 * [[Researching programs]]
 * [Awesome Rices Github](https://github.com/zemmsoares/awesome-rices)
 # Execution
+## Graphical modifications
 * [[Initial Install]]
 * [[Installing AwesomeWM]]
 * [[Setting up wicd-curses for wifi]]
+## Pentesting optimization 
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
 # Tiling Window Manager research 
