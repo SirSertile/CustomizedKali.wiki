@@ -23,7 +23,6 @@
 ## Graphical modifications
 * [[Initial Install]]
 * [[Installing AwesomeWM]]
-* [[Setting up wicd-curses for wifi]]
 ## Pentesting optimization 
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
