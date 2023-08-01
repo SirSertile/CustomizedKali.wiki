@@ -1,3 +1,4 @@
+# CURRENTLY BEING WORKED ON 
 # What is wicd-curses
 * wicd-curses is a terminal user interface to allow users to configure network connectivity. 
 * Commonly used for connecting to wifi 
