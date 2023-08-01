@@ -7,10 +7,9 @@
 # Programs I want
 * ranger
 * feh
-* fehbg 
-* subl
 * flameshot (customized colors) 
 * neofetch 
+* wicd-curses 
 * [lemonbar](https://github.com/LemonBoy/bar)
   * Status bar and stuff
 * [siji](https://github.com/stark/siji) 
