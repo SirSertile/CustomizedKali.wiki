@@ -13,6 +13,8 @@
 * Connect your computer to Ethernet 
 * Run ``sudo dhclient`` to start the DHCP connection process
 * Run ``sudo apt update`` and ``sudo apt upgrade`` to update repositories and upgrade the installed packages
+* Install NetworkManager 
+  * ``sudo apt-get install NetworkManager``
 # Installing LY 
 * [LY](https://github.com/fairyglade/ly) is a login manager, which allows you to select a window manager on boot.
 * Install dependencies to compile LY by running 
