@@ -22,6 +22,7 @@
 # Execution
 * [[Initial Install]]
 * [[Installing AwesomeWM]]
+* [[Setting up wicd-curses for wifi]]
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
 # Tiling Window Manager research 
