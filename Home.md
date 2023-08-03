@@ -23,6 +23,7 @@
 ## Graphical modifications
 * [[Initial Install]]
 * [[Installing AwesomeWM]]
+* [[Sakura Terminal]]
 ## Pentesting optimization 
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
