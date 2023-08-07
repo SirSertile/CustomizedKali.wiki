@@ -25,6 +25,7 @@
 * [[Installing AwesomeWM]]
 * [[Sakura Terminal]]
 ## Pentesting optimization 
+* [[Initialization of folder structure]]
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
 # Tiling Window Manager research 
