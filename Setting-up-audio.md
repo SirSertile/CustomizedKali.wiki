@@ -1,6 +1,6 @@
 # Setting up audio
 * I consider audio mission critical, as it allows for web conferencing and also listening to music as I work. 
-* This may not be 100% accurate to the actual utility of [ALSA](https://github.com/alsa-project/alsa-utils and [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/). If you've got questions, check their sites. 
+* This may not be 100% accurate to the actual utility of [ALSA](https://github.com/alsa-project/alsa-utils) and [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/). If you've got questions, check their sites. 
 ## Install alsa-utils
 * `sudo apt-get install alsa-utils`
 * ALSA ( Advanced Linux Sound Architecture ) is a system of modules that attaches to the kernel to allow sound to be played.
