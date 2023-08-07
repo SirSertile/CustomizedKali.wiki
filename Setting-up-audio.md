@@ -7,6 +7,8 @@
 * This may already be installed by default on Kali Linux, but you should double check. 
 ## Install and set up PulseAudio
 * PulseAudio is an audio control server put on top of the kernel layer (ALSA)
+* `sudo apt-get install pulseaudio pulseaudio-*`
+* This installs all the pulseaudio components including the modules for bluetooth.
 ## Install pavucontrol
 * This is a GTK based audio controller. Eventually we'd like to move away from this and use a TUI solution, but it's got all the modern features of an audio control software, and will get you up and running pretty quickly 
 ## Next steps 
