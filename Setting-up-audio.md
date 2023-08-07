@@ -14,10 +14,10 @@
 ## Installing bluetooth functionality
 * Install Bluez
   * `sudo apt-get install bluez`
-* This is your basic bluetooth protocol stack 
+  * This is your basic bluetooth protocol stack, which Bluetuith depends upon.
 * Install Bluetuith
   * `sudo go install https://github.com/darkhz/bluetuith`
-* [Bluetuith](https://github.com/darkhz/bluetuith) is a terminal user interface utility to scan, pair, and connect with bluetooth devices. 
+  * [Bluetuith](https://github.com/darkhz/bluetuith) is a terminal user interface utility to scan, pair, and connect with bluetooth devices. 
 #### Basic usage of Bluetuith
 * Start Bluetuith
   * `sudo bluetuith`
