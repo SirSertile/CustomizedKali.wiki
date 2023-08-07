@@ -23,6 +23,8 @@
 ## Graphical modifications
 * [[Initial Install]]
 * [[Installing AwesomeWM]]
+* [[Extending AwesomeWM with widgets]]
+* [[Bitmap fonts]]
 * [[Sakura Terminal]]
 ## Pentesting optimization 
 * [[Initialization of folder structure]]
