@@ -28,9 +28,3 @@
 * [[Initialization of folder structure]]
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
-# Tiling Window Manager research 
-* [[i3]] 
-  * [i3 homepage](https://i3wm.org/)
-* [[awesomeWM]]
-  * [awesomeWM homepage](https://awesomewm.org/)
-
