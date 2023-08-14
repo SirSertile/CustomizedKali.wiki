@@ -29,5 +29,6 @@
 * [[Sakura Terminal]]
 ## Pentesting optimization 
 * [[Initialization of folder structure]]
+* [[Pentest Tools]]
 # Tools
 * [terminal.sexy](https://terminal.sexy/)
