@@ -5,6 +5,10 @@
   * `mkdir $HOME/.config/awesome && cp /etc/xdg/awesome/rc.lua $HOME/.config/awesome/rc.lua`
 * Copy theme.lua to .config/awesome
   * `cp /etc/xdg/awesome/default/theme.lua $HOME/.config/awesome/mytheme.lua`
+## Removing XFCE
+* Make sure you log out and log in with LY using awesomewm.
+* ```sudo apt-get remove xfce*```
+* Congrats, you're locked in to using awesomewm
 # Install sublime text to configure rc.lua
 * Download the 64 bit .deb file from [sublime text's site](https://www.sublimetext.com/download)
 * `sudo dpkg -i (.deb file)` 
